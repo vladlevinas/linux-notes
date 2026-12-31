@@ -161,7 +161,8 @@
 - [1140. zenity](notes/zenity.md)
 - [1141. zforce](notes/zforce.md)
 - [1142. zile](notes/zile.md)
-- [1143. zypper](notes/zypper.md)
+- [1143. znc](notes/znc.md)
+- [1144. zypper](notes/zypper.md)
 - [115. btrfs](notes/btrfs.md)
 - [116. burpsuite](notes/burpsuite.md)
 - [117. busctl](notes/busctl.md)
@@ -1144,4 +1145,4 @@
 - [998. toolbox-init-container](notes/toolbox-init-container.md)
 - [999. toolbox-list](notes/toolbox-list.md)
 
-_Last updated: 2026-12-30 14:56:11 UTC_
+_Last updated: 2026-12-31 00:22:00 UTC_
